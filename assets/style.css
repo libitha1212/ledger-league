@@ -50,3 +50,71 @@
 .delete-user-btn:hover { background: rgba(190, 45, 55, .25); border-color: #ff8f95; }
 
 .cloud-status{font-size:10px;letter-spacing:.08em;padding:6px 9px;border:1px solid rgba(255,255,255,.16);border-radius:30px;color:#f0b45c;white-space:nowrap}.cloud-status.cloud-ok{color:#21f1a8;border-color:rgba(33,241,168,.35)}
+
+
+/* LIVE DASHBOARD - BIGGER FONT SIZE */
+
+.live-dashboard {
+    font-size: 18px;
+}
+
+.live-dashboard h1 {
+    font-size: 32px;
+}
+
+.live-dashboard h2 {
+    font-size: 26px;
+}
+
+.live-dashboard h3 {
+    font-size: 22px;
+}
+
+.live-dashboard table th {
+    font-size: 17px;
+    padding: 14px 12px;
+}
+
+.live-dashboard table td {
+    font-size: 18px;
+    padding: 14px 12px;
+}
+
+.live-dashboard .participant-name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.live-dashboard .score {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.live-dashboard .status {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .live-dashboard {
+        font-size: 17px;
+    }
+
+    .live-dashboard h1 {
+        font-size: 27px;
+    }
+
+    .live-dashboard table th,
+    .live-dashboard table td {
+        font-size: 16px;
+        padding: 12px 8px;
+    }
+
+    .live-dashboard .participant-name {
+        font-size: 18px;
+    }
+
+    .live-dashboard .score {
+        font-size: 20px;
+    }
+}
