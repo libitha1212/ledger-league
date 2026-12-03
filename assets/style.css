@@ -118,3 +118,29 @@
         font-size: 20px;
     }
 }
+
+/* LIVE DASHBOARD - PARTICIPANT NAME SIZES */
+
+/* Top 3 participants */
+.live-dashboard table tbody tr:nth-child(-n+3) td:first-child {
+    font-size: 23px !important;
+    font-weight: 800 !important;
+}
+
+/* All remaining participants */
+.live-dashboard table tbody tr:nth-child(n+4) td:first-child {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+}
+
+/* Mobile screen */
+@media (max-width: 768px) {
+    .live-dashboard table tbody tr:nth-child(-n+3) td:first-child {
+        font-size: 20px !important;
+    }
+
+    .live-dashboard table tbody tr:nth-child(n+4) td:first-child {
+        font-size: 17px !important;
+    }
+}
+
